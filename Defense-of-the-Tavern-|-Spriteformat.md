@@ -1,0 +1,1 @@
+All selfmade sprites are made in GIMP
